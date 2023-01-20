@@ -58,7 +58,7 @@ Once the installation is finished we can access the front of the store.
 
 ![imagen](https://user-images.githubusercontent.com/108748910/213568364-a6806193-2fef-4c12-b05e-507b199fb4f8.png)
 
-As for the back, for security it is necessary to delete the _install_ folder, once done we can log in with the admin account created during the installation
+As for the back, for security it is necessary to delete the _install_ folder, once done we can log in with the admin account created during the installation.
 
 ![imagen](https://user-images.githubusercontent.com/108748910/213568500-6ab1a341-cf71-4c66-9ac5-df0a0c05ab95.png)
 
